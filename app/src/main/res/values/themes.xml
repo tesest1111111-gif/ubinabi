@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GestureApp" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Base colors -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Material color attributes -->
+        <item name="colorPrimary">@color/accentDefault</item>
+        <item name="colorPrimaryDark">@color/surface</item>
+        <item name="colorAccent">@color/accentDefault</item>
+        <item name="colorControlNormal">@color/onSurfaceVariant</item>
+        <item name="colorControlActivated">@color/accentDefault</item>
+        <item name="colorControlHighlight">@color/accentDim</item>
+
+        <!-- Switch / SeekBar styling -->
+        <item name="colorSwitchThumbNormal">@color/onSurfaceVariant</item>
+    </style>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Surface / Background -->
+    <color name="background">#FF1A1A2E</color>
+    <color name="surface">#FF16213E</color>
+    <color name="surfaceVariant">#19222244</color>
+    <color name="surfaceCard">#19FFFFFF</color>
+    <color name="surfaceHighlight">#15455577</color>
+
+    <!-- On colors (text / icons) -->
+    <color name="onBackground">#FFFFFFFF</color>
+    <color name="onSurface">#FFFFFFFF</color>
+    <color name="onSurfaceVariant">#B0C8C8C8</color>
+    <color name="onSurfaceDim">#80B4B4B4</color>
+    <color name="onSurfaceMuted">#60B0B0B0</color>
+
+    <!-- Accent -->
+    <color name="accentDefault">#FF64B5F6</color>
+    <color name="accentMuted">#C864B5F6</color>
+    <color name="accentDim">#3364B5F6</color>
+    <color name="accentSurface">#1564B5F6</color>
+
+    <!-- Status -->
+    <color name="success">#FF64C864</color>
+    <color name="error">#FFC86464</color>
+    <color name="warning">#FFFFC864</color>
+
+    <!-- Separator -->
+    <color name="separator">#1FFFFFFF</color>
+    <color name="separatorStrong">#30FFFFFF</color>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UbiNabi</string>
+    <string name="accessibility_service_description">UbiNabiは、運動機能に制限のあるユーザーや片手操作を支援するジェスチャーナビゲーションアプリです。画面端のトリガーゾーンをスワイプするだけで、システムナビゲーション（戻る、ホーム、最近のアプリ）や画面操作（音量調整、画面ロック等）を簡単に実行できるようにします。</string>
+</resources>
