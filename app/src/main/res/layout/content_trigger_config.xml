@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="スワイプ距離ごとのアクション"
+        android:textSize="16sp"
+        android:textColor="@color/onSurfaceVariant"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Slot 0 (Short swipe) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="36dp"
+            android:layout_height="wrap_content"
+            android:text="↕"
+            android:textSize="18sp"
+            android:textColor="@color/onSurfaceVariant"
+            android:gravity="center" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ショートスワイプ（軽く）"
+                android:textSize="15sp"
+                android:textColor="@color/onSurface" />
+
+            <Spinner
+                android:id="@+id/slot0Spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Slot 0 App Picker (shown when LAUNCH_APP selected) -->
+    <LinearLayout
+        android:id="@+id/slot0AppRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/slot0AppLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="起動するアプリを選択してください"
+            android:textSize="14sp"
+            android:textColor="@color/onSurfaceVariant" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSlot0AppPicker"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="変更"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- Slot 1 (Long swipe) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="36dp"
+            android:layout_height="wrap_content"
+            android:text="↕↕"
+            android:textSize="18sp"
+            android:textColor="@color/onSurfaceVariant"
+            android:gravity="center" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ロングスワイプ（限界まで）"
+                android:textSize="15sp"
+                android:textColor="@color/onSurface" />
+
+            <Spinner
+                android:id="@+id/slot1Spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- App Grid (shown when slot 1 is LAUNCH_APP) -->
+    <LinearLayout
+        android:id="@+id/gridPickerRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ロングスワイプで起動するアプリ"
+            android:textSize="16sp"
+            android:textColor="@color/onSurface"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="4dp" />
+
+        <LinearLayout
+            android:id="@+id/gridContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="セルをタップしてアプリを割り当て"
+            android:textSize="12sp"
+            android:textColor="@color/onSurfaceVariant"
+            android:gravity="center"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- Position Offset Slider -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="位置オフセット"
+        android:textSize="16sp"
+        android:textColor="@color/onSurface"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="4dp" />
+
+    <SeekBar
+        android:id="@+id/offsetSeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100" />
+
+    <!-- Size Slider -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ゾーンサイズ"
+        android:textSize="16sp"
+        android:textColor="@color/onSurface"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="4dp" />
+
+    <SeekBar
+        android:id="@+id/sizeSeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="60" />
+
+    <!-- Touch Width Slider -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="タッチ判定幅"
+        android:textSize="16sp"
+        android:textColor="@color/onSurface"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="4dp" />
+
+    <SeekBar
+        android:id="@+id/touchWidthSeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100" />
+
+    <!-- Hold Duration Slider -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="長押し判定時間"
+        android:textSize="16sp"
+        android:textColor="@color/onSurface"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/holdDurationLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="200ms"
+        android:textSize="14sp"
+        android:textColor="@color/onSurfaceVariant"
+        android:layout_marginBottom="4dp" />
+
+    <SeekBar
+        android:id="@+id/holdDurationSeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="800" />
+
+</LinearLayout>
