@@ -1,31 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Surface / Background -->
-    <color name="background">#FF1A1A2E</color>
-    <color name="surface">#FF16213E</color>
-    <color name="surfaceVariant">#19222244</color>
-    <color name="surfaceCard">#19FFFFFF</color>
-    <color name="surfaceHighlight">#15455577</color>
+    <!-- Primary Brand Colors - Material Design 3 -->
+    <color name="primary">#FF6750A4</color>
+    <color name="onPrimary">#FFFFFFFF</color>
+    <color name="primaryContainer">#FFEADDFF</color>
+    <color name="onPrimaryContainer">#FF21005D</color>
 
-    <!-- On colors (text / icons) -->
-    <color name="onBackground">#FFFFFFFF</color>
-    <color name="onSurface">#FFFFFFFF</color>
-    <color name="onSurfaceVariant">#B0C8C8C8</color>
-    <color name="onSurfaceDim">#80B4B4B4</color>
-    <color name="onSurfaceMuted">#60B0B0B0</color>
+    <!-- Secondary Colors -->
+    <color name="secondary">#FF625B71</color>
+    <color name="onSecondary">#FFFFFFFF</color>
+    <color name="secondaryContainer">#FFE8DEF8</color>
+    <color name="onSecondaryContainer">#FF1E192B</color>
 
-    <!-- Accent -->
-    <color name="accentDefault">#FF64B5F6</color>
-    <color name="accentMuted">#C864B5F6</color>
-    <color name="accentDim">#3364B5F6</color>
-    <color name="accentSurface">#1564B5F6</color>
+    <!-- Tertiary Colors -->
+    <color name="tertiary">#FF7E5260</color>
+    <color name="onTertiary">#FFFFFFFF</color>
+    <color name="tertiaryContainer">#FFFFD9E3</color>
+    <color name="onTertiaryContainer">#FF31001D</color>
 
-    <!-- Status -->
-    <color name="success">#FF64C864</color>
-    <color name="error">#FFC86464</color>
-    <color name="warning">#FFFFC864</color>
+    <!-- Background & Surface - Light Theme -->
+    <color name="background">#FFFFFBFE</color>
+    <color name="onBackground">#FF1C1B1F</color>
+    <color name="surface">#FFFFFBFE</color>
+    <color name="onSurface">#FF1C1B1F</color>
+    <color name="surfaceVariant">#FFE7E0EC</color>
+    <color name="onSurfaceVariant">#FF49454F</color>
+    <color name="surfaceContainer">#FFF3EDF7</color>
+    <color name="surfaceContainerHigh">#FFECE6F0</color>
+    <color name="surfaceContainerHighest">#FFE6E0E9</color>
 
-    <!-- Separator -->
-    <color name="separator">#1FFFFFFF</color>
-    <color name="separatorStrong">#30FFFFFF</color>
+    <!-- Outline & Separator -->
+    <color name="outline">#FF79747E</color>
+    <color name="outlineVariant">#FFCAC4D0</color>
+    <color name="separator">#1F1C1B1F</color>
+
+    <!-- Status Colors -->
+    <color name="error">#FFB3261E</color>
+    <color name="onError">#FFFFFFFF</color>
+    <color name="errorContainer">#FFF9DEDC</color>
+    <color name="onErrorContainer">#FF410E0B</color>
+    <color name="success">#FF1B8A3E</color>
+    <color name="warning">#FFB58900</color>
+
+    <!-- Accent (Dynamic) -->
+    <color name="accentDefault">#FF6750A4</color>
+    <color name="accentMuted">#996750A4</color>
+    <color name="accentDim">#1F6750A4</color>
+    <color name="accentSurface">#F3E5F5</color>
+
+    <!-- Card Backgrounds -->
+    <color name="cardBackground">#FFFFFFFF</color>
+    <color name="cardStroke">#1F1C1B1F</color>
+    <color name="surfaceCard">#FFFFFF</color>
 </resources>

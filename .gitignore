@@ -1,12 +1,64 @@
-*.iml
-.gradle
-/local.properties
-/.idea
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+```
+# Build artifacts
+build/
+.apk
+.aab
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+.gradle-wrapper/
+
+# Local configuration file (sdk path, etc)
 local.properties
-/app/build
-/nul
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Android Studio generated files
+captures/
+.code-workspace
+
+# IntelliJ IDEA artifacts
+*.iml
+*.iws
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Python related (if any Python components)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Node.js related (if any web components)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Compiled files
+*.class
+*.dex
+
+# Compressed archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+```
